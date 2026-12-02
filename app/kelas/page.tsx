@@ -1,8 +1,8 @@
 export default function Kelas() {
   return (
     <div>
-      <h1>Welcome to the Kelas XI</h1>
-      <h2>This is a subheading</h2>
+      <h1>Welcome to the Kelas XI A</h1>
+      <h2>Shela Martika, Kelas XI A</h2>
     </div>
   );
 }

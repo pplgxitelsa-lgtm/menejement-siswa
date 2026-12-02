@@ -1,14 +1,8 @@
-'use client';
-
-import { useParams } from "next/navigation";
-
-export default function Id() {
-  const { id } = useParams();
-
+export default function Kelas() {
   return (
     <div>
-      <h1>Welcome to the kelas {id}</h1>
-      <h2>This is a subheading</h2>
+      <h1>Welcome to the Kelas XI A</h1>
+      <h2>Shela Martika, Kelas XI A</h2>
     </div>
   );
 }
